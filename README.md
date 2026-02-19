@@ -1,2 +1,2 @@
 # python-calculator
-Baaic calculator using python.
+Basic calculator using python.
